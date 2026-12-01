@@ -109,7 +109,3 @@ THÔNG SỐ KỸ THUẬT DESIGN (DÙNG ĐỂ CHẤM ĐIỂM)
 
 ---
 
-### 3. Checklist 30 giây trước khi nộp bài
-
-* Đổi tên bảng ở góc trên bên trái thành: `[Tên Lớp]_IT103_Session02_Ex07`.
-* Kiểm tra quyền chia sẻ: Bấm **Share** $\rightarrow$ **Anyone with the link** $\rightarrow$ **Can view** $\rightarrow$ **Copy link**.
