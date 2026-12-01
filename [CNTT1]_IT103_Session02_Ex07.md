@@ -8,7 +8,7 @@ Bấm nút **Copy** ở góc trên bên phải khung dưới đây để lấy t
 
 ```text
 ========================================================================
-KHU VỰC REPORT — [Tên Lớp]_IT103_Session02_Ex07
+KHU VỰC REPORT — [CNTT1]_IT103_Session02_Ex07
 ========================================================================
 
 BƯỚC 1: BẢNG MÀU & KIỂM TRA ĐỘ TƯƠNG PHẢN WCAG AA (8 CẶP CHỮ / NỀN)
