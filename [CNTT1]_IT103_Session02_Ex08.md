@@ -1,4 +1,5 @@
-Dưới đây là toàn bộ nội dung bài làm **`[Tên Lớp]_IT103_Session02_Ex08`** (*Thiết kế hệ thống chữ cho màn hình hóa đơn chuyến đi*), được trình bày rõ ràng theo đúng hai khu vực **Report** và **Design** trong các khung mã nguồn có nút **Copy** để bạn sao chép nhanh và dán thẳng lên bảng **FigJam**.
+
+Thiết kế hệ thống chữ cho màn hình hóa đơn chuyến đi
 
 ---
 
